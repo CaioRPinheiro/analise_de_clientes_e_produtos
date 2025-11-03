@@ -7,10 +7,10 @@ O objetivo principal foi realizar todo o processo de BI: desde a formulação da
 ##  dashboards Finais
 
 ### Página 1: Resumo de Clientes
-![Dashboard de Clientes](printAnalisedeProdutosPB.png)
+![Dashboard de Clientes](printResumoClientesPB.png)
 
 ### Página 2: Análise de Produtos
-![Dashboard de Produtos](printResumoClientesPB.png)
+![Dashboard de Produtos](printAnalisedeProdutosPB.png)
 
 
 ## Ferramentas Utilizadas
